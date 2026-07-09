@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>"走出"同质化" · 大运河古镇文化活化项目</title>
   <meta name="description" content="大运河沿线古市镇的文化个性挖掘与活化利用路径研究" />
-  <!-- rebuild: 2026-07-09T10:40:00Z -->
   <style>
     :root {
       --bg: #f5f2ea;
@@ -198,92 +197,48 @@
 
     .timeline { display: grid; gap: 16px; grid-template-columns: repeat(3, minmax(0,1fr)); }
 
-    .doc-viewer {
-      width: 100%;
-      height: 700px;
-      border-radius: 16px;
-      overflow: hidden;
-      box-shadow: var(--shadow);
-    }
-
-    /* 文本框与可折叠样式 */
-    .text-box {
-      padding: 18px;
-      background: linear-gradient(180deg, rgba(255,255,255,0.98), var(--surface));
+    .content-section {
+      background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 14px;
+      border-radius: 24px;
+      padding: 30px;
+      margin: 20px 0;
+      box-shadow: var(--shadow);
+      line-height: 1.8;
     }
 
-    .text-box p.hint { margin: 0 0 12px; color: var(--muted); font-size: 0.95rem; }
-
-    .text-box details {
-      background: rgba(46,107,79,0.03);
-      border: 1px solid rgba(46,107,79,0.06);
-      padding: 12px;
-      border-radius: 10px;
-      margin-bottom: 10px;
-    }
-
-    /* summary 布局：标题 + 控制按钮 */
-    .text-box summary {
-      list-style: none;
-      cursor: pointer;
-      font-weight: 700;
+    .content-section h3 {
       color: var(--primary-dark);
-      outline: none;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding-right: 8px;
+      font-size: 1.2rem;
+      margin-top: 24px;
+      margin-bottom: 12px;
+      border-left: 4px solid var(--accent);
+      padding-left: 12px;
     }
 
-    .text-box .doc-content {
-      margin-top: 8px;
-      color: var(--muted);
-      overflow: hidden;
-      max-height: 0;
-      opacity: 0;
-      transition: max-height 360ms ease, opacity 260ms ease;
+    .content-section h3:first-child {
+      margin-top: 0;
     }
 
-    /* 当折叠打开，增加 max-height 并淡入 */
-    .text-box details[open] .doc-content {
-      max-height: 800px; /* 足够容纳内容 */
-      opacity: 1;
+    .content-section p {
+      color: var(--text);
+      margin: 12px 0;
+      text-align: justify;
     }
 
-    .text-box ol { padding-left: 18px; margin: 8px 0 0; }
-
-    /* 图标样式与动画 */
-    .expand-btn {
-      background: transparent;
+    .content-section strong {
       color: var(--primary-dark);
-      border: 1px solid rgba(46,107,79,0.08);
-      padding: 6px 10px;
-      border-radius: 8px;
-      font-weight: 600;
-      cursor: pointer;
-      font-size: 0.9rem;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
     }
 
-    .expand-btn .icon {
-      width: 14px;
-      height: 14px;
-      display: inline-block;
-      transition: transform 260ms ease;
-      transform-origin: center;
+    .content-section ul, .content-section ol {
+      color: var(--text);
+      margin: 12px 0;
+      padding-left: 24px;
     }
 
-    /* 细化：当 details 打开时旋转图标 */
-    .text-box details[open] summary .expand-btn .icon {
-      transform: rotate(180deg);
+    .content-section li {
+      margin: 8px 0;
     }
-
-    .expand-btn:focus { box-shadow: 0 0 0 3px rgba(46,107,79,0.08); outline: none; }
 
     footer {
       padding: 30px 0 44px;
@@ -298,8 +253,7 @@
       .hero-grid, .grid-3, .grid-2, .stats, .timeline { grid-template-columns: 1fr; }
       .nav-links { display: none; }
       .hero-card { padding: 28px; }
-      .doc-viewer { height: 500px; }
-      .text-box summary { font-size: 0.95rem; }
+      .content-section { padding: 20px; }
     }
   </style>
 </head>
@@ -323,7 +277,7 @@
         <div class="hero-card">
           <div class="eyebrow">国创赛 互联网+ 第27年</div>
           <h1>"走出"同质化"——大运河古镇文化活化</h1>
-          <p>大运河沿线古镇蕴含深厚的文化底蕴，但长期面临"千镇一面"的同质化困境。本项目通过文化特色的深度识别、数字化转化与可持续活化机[...]
+          <p>大运河沿线古镇蕴含深厚的文化底蕴，但长期面临"千镇一面"的同质化困境。本项目通过文化特色的深度识别、数字化转化与可持续活化机制，推动古镇从静态保护走向活态发展，从被保护走向被理解。</p>
           <div class="actions">
             <a class="btn btn-primary" href="#solution">查看方案</a>
             <a class="btn btn-secondary" href="#background">了解详情</a>
@@ -348,13 +302,209 @@
         <h2 class="section-title">项目背景</h2>
         <div class="grid grid-2">
           <div class="panel">
-            <p><strong>大运河文化价值：</strong>大运河是中华文明流动传承的重要载体，沿线古镇是运河文化的重要承载体。这些古镇具有独特的历史底�[...]
+            <p><strong>大运河文化价值：</strong>大运河是中华文明流动传承的重要载体，沿线古镇是运河文化的重要承载体。这些古镇具有独特的历史底蕴、建筑风格、手工技艺和民俗文化。</p>
           </div>
           <div class="panel">
-            <p><strong>现实困境：</strong>在现代化进程中，许多大运河古镇面临"看起来相似"的视觉同质化，其独特的文化特色难以被感知、被理解、被��[...]
+            <p><strong>现实困境：</strong>在现代化进程中，许多大运河古镇面临"看起来相似"的视觉同质化，其独特的文化特色难以被感知、被理解、被持续传承，存在文化认同度低、产业竞争力不足等问题。</p>
           </div>
         </div>
         <div class="stats">
           <div class="stat"><strong>10+</strong><span>古镇群体</span></div>
-          <div class="stat"><strong>百���+</strong><span>文化积淀</span></div>
+          <div class="stat"><strong>百年+</strong><span>文化积淀</span></div>
           <div class="stat"><strong>千+</strong><span>文化要素</span></div>
+          <div class="stat"><strong>1套</strong><span>完整方案</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="problem">
+      <div class="container">
+        <h2 class="section-title">核心问题分析</h2>
+        <div class="grid grid-3">
+          <div class="feature-card">
+            <h3>视觉同质化</h3>
+            <p>大运河古镇因地理位置相近、历史背景相似，建筑风格、街区布局高度相似，容易产生"审美疲劳"，难以形成清晰的差异化认知。</p>
+          </div>
+          <div class="feature-card">
+            <h3>文化特色模糊</h3>
+            <p>各古镇的独特文化特征（地方技艺、民俗活动、历史故事）未被系统挖掘、整理和呈现，文化属性难以被外界感知和记忆。</p>
+          </div>
+          <div class="feature-card">
+            <h3>传播手段落后</h3>
+            <p>传统展示方式（图文、导览牌）信息量有限，难以满足新一代游客的体验需求，无法形成有效的文化认同和重游欲望。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="solution">
+      <div class="container">
+        <h2 class="section-title">创新解决方案</h2>
+        <div class="grid grid-3">
+          <div class="feature-card">
+            <h3>文化特色识别体系</h3>
+            <p>通过田野调查、文献研究、社区座谈等方式，深度挖掘古镇的历史渊源、传统技艺、节庆活动、建筑符号等独特文化要素，建立完整的文化基因库。</p>
+          </div>
+          <div class="feature-card">
+            <h3>数字化转化与展示</h3>
+            <p>将文化特色转化为互动式网页、AR展示、沉浸式体验等数字产品，让游客和社区成员能够跨地域、跨时间地感知和体验古镇的文化精神气质。</p>
+          </div>
+          <div class="feature-card">
+            <h3>社区共创运营机制</h3>
+            <p>建立社区居民、商户、文化工作者和年轻群体的参与机制，鼓励内容共创、文化活动策划与持续更新，形成从"被看见"到"被理解"的长期循环。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="implementation">
+      <div class="container">
+        <h2 class="section-title">实施路径</h2>
+        <div class="timeline">
+          <div class="timeline-card">
+            <h3>第一阶段：资源调研</h3>
+            <p>完成目标古镇的深度调研与文化资源清单编制，建立包括历史故事、传统技艺、建筑特色等内容的基础数据库。</p>
+          </div>
+          <div class="timeline-card">
+            <h3>第二阶段：数字转化</h3>
+            <p>设计和开发古镇文化展示的数字化产品（含网页、AR导览等），实现文化信息的多维度、可视化呈现，为传播做准备。</p>
+          </div>
+          <div class="timeline-card">
+            <h3>第三阶段：持续运营</h3>
+            <p>建立社区参与机制和可持续发展路径，通过定期更新、社区活动、文化节庆等形式保持传播活力，实现文化活化的长期目标。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="documents">
+      <div class="container">
+        <h2 class="section-title">项目文档详情</h2>
+        <div class="content-section">
+          <h3>一、项目概述</h3>
+          <p>本项目致力于通过系统的文化挖掘、创意转化与数字创新，将大运河沿线古镇的深厚文化底蕴转化为具有吸引力的文化体验产品，打破"千镇一面"的同质化局面。</p>
+
+          <h3>二、研究背景与意义</h3>
+          <p><strong>现状分析：</strong>大运河是中��的黄金通道，其沿线古镇承载了丰富的历史文化遗产。然而，在全球化与现代化冲击下，这些古镇面临着严峻挑战：</p>
+          <ul>
+            <li>文化认同度低：游客对古镇的文化特色缺乏深层理解，往往"走马观花"</li>
+            <li>发展方向模糊：古镇现代化改造中缺乏文化引领，容易陷入同质化竞争</li>
+            <li>社区参与度不足：当地居民在文化活化中的主体作用未得到充分发挥</li>
+            <li>数字化程度低：传统展示手段无法满足新时代游客的体验需求</li>
+          </ul>
+
+          <h3>三、核心目标</h3>
+          <p><strong>总目标：</strong>"走出同质化"——通过系统的文化挖掘、创意设计、数字化呈现和社区运营，使大运河古镇的文化特色得到充分展示和传承。</p>
+          <p><strong>具体目标包括：</strong></p>
+          <ul>
+            <li>建立大运河古镇文化特色识别体系，完成至少10个古镇的深度文化调研</li>
+            <li>开发古镇文化数字化展示平台，包含网页、AR、社交媒体内容等多种形式</li>
+            <li>形成可复制的古镇文化活化运营模式，支持推广到更多古镇</li>
+            <li>培养社区参与式文化共建机制，激发当地居民的主动参与</li>
+            <li>创造经济价值与社会价值的有机结合，推动文化旅游融合发展</li>
+          </ul>
+
+          <h3>四、创新要点</h3>
+          <p><strong>1. 学科交叉创新</strong>融合历史学、民俗学、设计学、信息技术等多领域知识，打造兼具学术深度和实践应用的创新方案。</p>
+          <p><strong>2. 用户中心的设计理念</strong>以游客体验和社区参与为核心，设计"从了解到参与"的全链路体验。</p>
+          <p><strong>3. 数字化与人文关怀的融合</strong>利用现代技术展示传统文化，在保留文化真实性的前提下进行创意转化。</p>
+          <p><strong>4. 可持续发展机制</strong>建立社区共创、定期更新、多方参与的运营模式，确保项目的长期活力。</p>
+
+          <h3>五、预期成果</h3>
+          <p><strong>1. 学科交叉：</strong>融合历史学、民俗学、设计学、信息技术等多领域知识，打造兼具学术深度和实践应用的创新方案。为文化遗产保护提供新的理论框架。</p>
+          <p><strong>2. 可复制性：</strong>建立针对大运河古镇的通用解决方案框架，支持在不同古镇的推广和迭代，形成可持续发展生态。减少重复投入成本。</p>
+          <p><strong>3. 社会效益：</strong>助力古镇的文化保护与产业活化，增强文化认同，推动青年返乡与社区共建，实现"活化而非单纯保护"的目标。</p>
+          <p><strong>4. 创新价值：</strong>为"文化遗产保护+数字转化+社区参与"的新型文旅融合模式提供实践范例，有助于推动文化产业的高质量发展。</p>
+
+          <h3>六、实施计划</h3>
+          <p><strong>第一阶段：调研与规划（第1-2个月）</strong></p>
+          <ul>
+            <li>深入10个以上大运河古镇进行田野调查，收集文化资料</li>
+            <li>访谈当地居民、文化工作者、商户等多个群体</li>
+            <li>编制古镇文化特色档案库</li>
+            <li>确定重点展示的文化要素和叙事主题</li>
+          </ul>
+          <p><strong>第二阶段：设计与开发（第3-5个月）</strong></p>
+          <ul>
+            <li>设计古镇文化展示的品牌视觉系统</li>
+            <li>开发交互式网页展示平台</li>
+            <li>制作AR导览应用和VR体验内容</li>
+            <li>创意策划社交媒体内容矩阵</li>
+          </ul>
+          <p><strong>第三阶段：试点与优化（第6-7个月）</strong></p>
+          <ul>
+            <li>选择2-3个古镇进行试点推广</li>
+            <li>收集用户反馈，进行产品优化</li>
+            <li>建立社区参与机制和内容共创流程</li>
+            <li>培训当地运营团队</li>
+          </ul>
+          <p><strong>第四阶段：推广与运营（第8-12个月）</strong></p>
+          <ul>
+            <li>完成全部10个古镇的数字化展示产品</li>
+            <li>建立统一的运营管理平台</li>
+            <li>定期更新和维护内容</li>
+            <li>组织文化活动和社区运营</li>
+          </ul>
+
+          <h3>七、团队配置</h3>
+          <p>项目由多学科背景的专业团队组成：</p>
+          <ul>
+            <li><strong>历史文化专家</strong>：负责文化资源调研和挖掘</li>
+            <li><strong>设计团队</strong>：负责品牌视觉设计和用户体验设计</li>
+            <li><strong>技术开发团队</strong>：负责网页、AR、APP等数字产品开发</li>
+            <li><strong>社区运营团队</strong>：负责当地社区对接和内容共创</li>
+            <li><strong>市场推广团队</strong>：负责渠道建设和品牌传播</li>
+          </ul>
+
+          <h3>八、预算与资源需求</h3>
+          <p>项目总体预算包括：</p>
+          <ul>
+            <li>田野调查与资料收集：调查差旅、资料整理等</li>
+            <li>设计与开发：视觉设计、网页开发、AR/VR内容等</li>
+            <li>平台建设：服务器、域名、内容管理系统等</li>
+            <li>社区运营：活动策划、社区培训、内容审核等</li>
+            <li>推广宣传：媒体投放、渠道合作、品牌建设等</li>
+          </ul>
+
+          <h3>九、预期挑战与解决方案</h3>
+          <p><strong>挑战1：文化资源分散，调研成本高</strong></p>
+          <p>解决方案：与当地文化部门、景区、高校等建立合作关系，共享资源；建立众创参与的众创模式，降低调研成本。</p>
+          <p><strong>挑战2：社区参与度不足</strong></p>
+          <p>解决方案：开发易用的内容共创工具；建立激励机制，调动社区参与热情；定期举办文化活动，强化社区认同。</p>
+          <p><strong>挑战3：内容持续更新的难度</strong></p>
+          <p>解决方案：建立内容库和模板化生产流程；培养专业的内容运营团队；建立定期更新的工作机制和评估体系。</p>
+
+          <h3>十、项目意义与前景</h3>
+          <p>本项目是对新时代文化遗产保护与传承模式的积极探索。它不仅为大运河古镇的发展提供了新思路，也为全国其他文化遗产地的活化提供了可借鉴的案例。随着文化旅游融合的深入推进，这样的项目将成为推动文化产业发展的重要动力。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="team">
+      <div class="container">
+        <h2 class="section-title">项目特色与预期成果</h2>
+        <div class="grid grid-2">
+          <div class="panel">
+            <p><strong>学科交叉：</strong>融合历史学、民俗学、设计学、信息技术等多领域知识，打造兼具学术深度和实践应用的创新方案。</p>
+          </div>
+          <div class="panel">
+            <p><strong>可复制性：</strong>建立针对大运河古镇的通用解决方案框架，支持在不同古镇的推广和迭代，形成可持续发展生态。</p>
+          </div>
+          <div class="panel">
+            <p><strong>社会效益：</strong>助力古镇的文化保护与产业活化，增强文化认同，推动青年返乡与社区共建，实现"活化而非单纯保护"的目标。</p>
+          </div>
+          <div class="panel">
+            <p><strong>创新价值：</strong>为"文化遗产保护+数字转化+社区参与"的新型文旅融合模式提供实践范例，有助于推动文化产业的高质量发展。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>国创赛（互联网+）第27年 · "走出"同质化"大运河沿线古市镇的文化个性挖掘与活化利用路径研究</p>
+    </div>
+  </footer>
+</body>
+</html>
