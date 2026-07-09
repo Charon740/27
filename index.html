@@ -197,6 +197,14 @@
 
     .timeline { display: grid; gap: 16px; grid-template-columns: repeat(3, minmax(0,1fr)); }
 
+    .doc-viewer {
+      width: 100%;
+      height: 700px;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
     footer {
       padding: 30px 0 44px;
       color: var(--muted);
@@ -210,6 +218,7 @@
       .hero-grid, .grid-3, .grid-2, .stats, .timeline { grid-template-columns: 1fr; }
       .nav-links { display: none; }
       .hero-card { padding: 28px; }
+      .doc-viewer { height: 500px; }
     }
   </style>
 </head>
@@ -222,6 +231,7 @@
         <a href="#problem">问题分析</a>
         <a href="#solution">解决方案</a>
         <a href="#implementation">实施路径</a>
+        <a href="#documents">项目文档</a>
       </nav>
     </div>
   </header>
@@ -232,7 +242,7 @@
         <div class="hero-card">
           <div class="eyebrow">国创赛 互联网+ 第27年</div>
           <h1>"走出"同质化"——大运河古镇文化活化</h1>
-          <p>大运河沿线古镇蕴含深厚的文化底蕴，但长期面临"千镇一面"的同质化困境。本项目通过文化特色的深度识别、数字化转化与可持续活化机制，助力古镇从静态保护走向活态发展、从被保护走向被理解。</p>
+          <p>大运河沿线古镇蕴含深厚的文化底蕴，但长期面临"千镇一面"的同质化困境。本项目通过文化特色的深度识别、数字化转化与可持续活化机[...]
           <div class="actions">
             <a class="btn btn-primary" href="#solution">查看方案</a>
             <a class="btn btn-secondary" href="#background">了解详情</a>
@@ -257,10 +267,10 @@
         <h2 class="section-title">项目背景</h2>
         <div class="grid grid-2">
           <div class="panel">
-            <p><strong>大运河文化价值：</strong>大运河是中华文明流动传承的重要载体，沿线古镇是运河文化的重要承载体。这些古镇具有独特的历史底蕴、建筑风格、手工技艺和民俗文化。</p>
+            <p><strong>大运河文化价值：</strong>大运河是中华文明流动传承的重要载体，沿线古镇是运河文化的重要承载体。这些古镇具有独特的历史底蕴[...]
           </div>
           <div class="panel">
-            <p><strong>现实困境：</strong>在现代化进程中，许多大运河古镇面临"看起来相似"的视觉同质化，其独特的文化特色难以被感知、被理解、被持续传承，存在文化认同度低、产业竞争力不足等问题。</p>
+            <p><strong>现实困境：</strong>在现代化进程中，许多大运河古镇面临"看起来相似"的视觉同质化，其独特的文化特色难以被感知、被理解、被欣赏[...]
           </div>
         </div>
         <div class="stats">
@@ -298,15 +308,15 @@
         <div class="grid grid-3">
           <div class="feature-card">
             <h3>文化特色识别体系</h3>
-            <p>通过田野调查、文献研究、社区座谈等方式，深度挖掘古镇的历史渊源、传统技艺、节庆活动、建筑符号等独特文化要素，建立完整的文化基因库。</p>
+            <p>通过田野调查、文献研究、社区座谈等方式，深度挖掘古镇的历史渊源、传统技艺、节庆活动、建筑符号等独特文化要素，建立完整的文化特征库[...]
           </div>
           <div class="feature-card">
             <h3>数字化转化与展示</h3>
-            <p>将文化特色转化为互动式网页、AR展示、沉浸式体验等数字产品，让游客和社区成员能够跨地域、跨时间地感知和体验古镇的文化精神气质。</p>
+            <p>将文化特色转化为互动式网页、AR展示、沉浸式体验等数字产品，让游客和社区成员能够跨地域、跨时间地感知和体验古镇的文化精神气质[...]
           </div>
           <div class="feature-card">
             <h3>社区共创运营机制</h3>
-            <p>建立社区居民、商户、文化工作者和年轻群体的参与机制，鼓励内容共创、文化活动策划与持续更新，形成从"被看见"到"被理解"的长期循环。</p>
+            <p>建立社区居民、商户、文化工作者和年轻群��的参与机制，鼓励内容共创、文化活动策划与持续更新，形成从"被看见"到"被理解"的长期活化[...]
           </div>
         </div>
       </div>
@@ -348,6 +358,18 @@
           <div class="panel">
             <p><strong>创新价值：</strong>为"文化遗产保护+数字转化+社区参与"的新型文旅融合模式提供实践范例，有助于推动文化产业的高质量发展。</p>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="documents">
+      <div class="container">
+        <h2 class="section-title">项目文档</h2>
+        <div class="panel" style="padding: 0; overflow: hidden;">
+          <iframe class="doc-viewer" 
+                  src="https://view.officeapps.live.com/op/embed.aspx?src=https://raw.githubusercontent.com/Charon740/27/main/word%2Bpdf.docx" 
+                  frameborder="0">
+          </iframe>
         </div>
       </div>
     </section>
